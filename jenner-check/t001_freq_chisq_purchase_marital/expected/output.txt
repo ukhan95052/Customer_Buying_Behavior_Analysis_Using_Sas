@@ -1,0 +1,53 @@
+                                                   The Jenner System               07:15 Sunday, December 27, 2026     1
+
+                                                   The FREQ Procedure
+
+                                              Table of PURCHASE by MARITAL
+
+                                          PURCHASE     MARITAL
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |      3 |      2 |      5
+                                                   |  30.00 |  20.00 |  50.00
+                                                   |  60.00 |  40.00 |
+                                                   |  60.00 |  40.00 |
+                                          ---------+--------+--------+
+                                                 1 |      2 |      3 |      5
+                                                   |  20.00 |  30.00 |  50.00
+                                                   |  40.00 |  60.00 |
+                                                   |  40.00 |  60.00 |
+                                          ---------+--------+--------+
+                                          Total           5        5       10
+                                                      50.00    50.00   100.00
+
+                                      Statistics for Table of PURCHASE by MARITAL
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      0.4000    0.5271
+                                 Likelihood Ratio Chi-Square    1      0.4027    0.5257
+                                 Continuity Adj. Chi-Square     1      0.0000    1.0000
+                                 Mantel-Haenszel Chi-Square     1      0.3600    0.5485
+                                 Phi Coefficient                       0.2000
+                                 Contingency Coefficient               0.1961
+                                 Cramer's V                            0.2000
+
+                                  WARNING: 100% of the cells have expected counts less
+                                           than 5. Chi-Square may not be a valid test.
+
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Cell (1,1) Frequency (F)         3
+                                           Left-sided Pr <= F          0.8968
+                                           Right-sided Pr >= F         0.5000
+
+                                           Table Probability (P)       0.3968
+                                           Two-sided Pr <= P           1.0000
+
+                                                    Sample Size = 10
+

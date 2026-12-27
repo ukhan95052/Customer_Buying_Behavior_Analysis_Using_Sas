@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_chisq_purchase_marital",
+  "source_file": "sas_project_final_copy_2.sas",
+  "source_blob_sha": "6954c807e8b83c875fcbfd5ce28027eec4e67ce8",
+  "source_commit": "aa31bbb502bbad9a544d3ef02a4acc6e4114307f",
+  "notes": "PROC FREQ chi-square of PURCHASE by MARITAL on 10 sample rows replacing khanproj.marriedbuyer; libname redirected to current directory."
+}

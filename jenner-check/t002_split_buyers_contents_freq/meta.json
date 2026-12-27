@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_split_buyers_contents_freq",
+  "source_file": "sas_project_final_copy_2.sas",
+  "source_blob_sha": "6954c807e8b83c875fcbfd5ce28027eec4e67ce8",
+  "source_commit": "aa31bbb502bbad9a544d3ef02a4acc6e4114307f",
+  "notes": "PROC CONTENTS, PROC SQL buyer/gender splits, PROC UNIVARIATE and PROC FREQ on 12 sample rows replacing khanproj.project1; libname redirected; intermediate tables read from WORK."
+}

@@ -1,0 +1,96 @@
+
+
+      Fitted Normal Distribution for INCOME
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu            9250
+Std Dev     Sigma     1823.654
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.11851855   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.01603998   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.11762811   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0   6500.00000   5007.54616
+     5.0   6500.00000   6250.35594
+    10.0   6500.00000   6912.89323
+    25.0   7850.00000   8019.96400
+    50.0   9400.00000   9250.00000
+    75.0  10500.00000  10480.03600
+    90.0  12000.00000  11587.10677
+    95.0  12000.00000  12249.64406
+    99.0  12000.00000  13492.45384
+
+                                                   The Jenner System               07:15 Sunday, December 27, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  INCOME
+
+                                                        Moments
+
+                            N                           8    Sum Weights                  8
+                            Mean                     9250    Sum Observations         74000
+                            Std Deviation       1823.6541    Variance            3325714.29
+                            Skewness           -0.0183725    Kurtosis            -0.7223702
+                            Uncorrected SS      707780000    Corrected SS          23280000
+                            Coeff Variation    19.7151795    Std Error Mean      644.759091
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     9250.000     Std Deviation               1824
+                                 Median   9400.000     Variance                 3325714
+                                 Mode         .        Range                       5500
+                                                       Interquartile Range         2650
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.34644    Pr > |t|    <.0001
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         12000
+                                                 99%              12000
+                                                 95%              12000
+                                                 90%              12000
+                                                 75% Q3           10500
+                                                 50% Median        9400
+                                                 25% Q1            7850
+                                                 10%               6500
+                                                 5%                6500
+                                                 1%                6500
+                                                 0% Min            6500
+
+
+                                                  Extreme Observations
+ 
+                                         ----Lowest----        ----Highest----
+ 
+                                         Value      Obs         Value      Obs
+
+                                          6500        3          9000        1
+                                          7500        4          9800        8
+                                          8200        7         10000        6
+                                          9000        1         11000        2
+                                          9800        8         12000        5
+
