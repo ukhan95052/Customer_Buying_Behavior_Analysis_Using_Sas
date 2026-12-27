@@ -1,0 +1,35 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for khanproj.marriedbuyer (the original library lives on the author's desktop) */
+5          libname khanproj ".";
+NOTE: Libref KHANPROJ was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_99cf3c15c23a4ec69af242d643bbcaf7
+6          data khanproj.marriedbuyer;
+7           input PURCHASE MARITAL AMOUNT INCOME EDLEVEL RACE;
+8           datalines;
+19         ;
+20         run;
+
+NOTE: The data set KHANPROJ.MARRIEDBUYER has 10 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21
+22         * martial_status variable against purchase (y/m) variable;
+23
+24         proc freq data = khanproj.marriedbuyer;
+25         tables PURCHASE*MARITAL
+26         /chisq
+27         ;
+28         run;
+NOTE: There were 10 observations read from the data set KHANPROJ.MARRIEDBUYER.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

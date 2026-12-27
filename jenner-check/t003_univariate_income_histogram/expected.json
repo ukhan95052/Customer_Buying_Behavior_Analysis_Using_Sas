@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-27T07:15:14.928290Z",
+  "_captured_run_id": "r_f0b4c25d1dd34a3e9225faee7742ab08",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set KHANPROJ.MARRIEDBUYER has 8 observations and 6 variables.",
+    "NOTE: There were 8 observations read from the data set KHANPROJ.MARRIEDBUYER."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
